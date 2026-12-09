@@ -6,3 +6,5 @@ probe.log
 *.log
 *.tmp
 .DS_Store
+probe*.js
+sample.json
