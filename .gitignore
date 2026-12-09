@@ -8,3 +8,4 @@ probe.log
 .DS_Store
 probe*.js
 sample.json
+release.json
