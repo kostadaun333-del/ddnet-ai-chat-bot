@@ -1,0 +1,24 @@
+﻿count 1426
+{
+ "addresses": [
+  "tw-0.6+udp://2.27.41.228:8303",
+  "tw-0.7+udp://2.27.41.228:8303"
+ ],
+ "location": "eu:de",
+ "info": {
+  "max_clients": 32,
+  "max_players": 32,
+  "passworded": false,
+  "game_type": "DDraceNetwork",
+  "name": "MRX HvH TAS Server",
+  "map": {
+   "name": "Aip-Gores_rocket",
+   "sha256": "6d979eca137afb4aed7f7567a4d8a311f4ea85d4a5c921e6fdf3bf54a908f8d4",
+   "size": 305321
+  },
+  "version": "0.6, 20.2.1 176fc2f9ab85ace7",
+  "client_score_kind": "time",
+  "requires_login": false,
+  "clients": []
+ }
+}

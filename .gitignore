@@ -1,0 +1,8 @@
+node_modules/
+dist/
+config.json
+probe.js
+probe.log
+*.log
+*.tmp
+.DS_Store

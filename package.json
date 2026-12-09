@@ -1,0 +1,24 @@
+{
+  "name": "ddnet-ai-chat-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DDNet / Teeworlds AI chat bot with a local Russian control panel",
+  "main": "src/main.js",
+  "bin": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "build": "pkg . --targets node22-win-x64 --output dist/DDNet-AI-Chat.exe"
+  },
+  "dependencies": {
+    "teeworlds": "^2.6.1"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "^6.6.0"
+  },
+  "pkg": {
+    "targets": [
+      "node22-win-x64"
+    ],
+    "outputPath": "dist"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "apiBase": "https://api.groq.com/openai/v1",
+  "apiKey": "ВСТАВЬ_СВОЙ_КЛЮЧ",
+  "model": "openai/gpt-oss-120b",
+  "systemPrompt": "Ты дружелюбный игрок в чате DDNet. Отвечай коротко, одной фразой, до 160 символов, на языке собеседника. Без эмодзи, без markdown, без пояснений.",
+  "maxTokens": 300,
+  "maxReplyChars": 200,
+  "temperature": 0.9,
+  "nick": "AI Chat",
+  "clan": "",
+  "servers": [
+    "127.0.0.1:8303"
+  ],
+  "replyMode": "mention",
+  "prefix": "!ai",
+  "cooldownMs": 4000,
+  "replyDelayMs": 1500,
+  "mentionNames": "",
+  "ignoreWords": "joined,left,entered,muted,not permitted,version,visit,rules,welcome,spectator,connecting,disconnected"
+}
